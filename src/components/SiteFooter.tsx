@@ -33,12 +33,23 @@ export default function SiteFooter() {
             </a>
           </p>
         </div>
-        <Link
-          href="/captain"
-          className="font-bold text-white/60 underline-offset-4 hover:text-sun hover:underline"
-        >
-          Host login
-        </Link>
+        <div className="flex items-center gap-4">
+          <Link
+            href="/tournament"
+            className="font-bold text-white/60 underline-offset-4 hover:text-sun hover:underline"
+          >
+            Tournament
+          </Link>
+          <span className="text-white/25" aria-hidden="true">
+            ·
+          </span>
+          <Link
+            href="/captain"
+            className="font-bold text-white/60 underline-offset-4 hover:text-sun hover:underline"
+          >
+            Host login
+          </Link>
+        </div>
       </div>
     </footer>
   );

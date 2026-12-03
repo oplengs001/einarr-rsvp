@@ -42,7 +42,7 @@ export function isSupabaseConfigured(): boolean {
   return true;
 }
 
-function getSupabaseAdmin(): SupabaseClient | null {
+export function getSupabaseAdmin(): SupabaseClient | null {
   if (!isSupabaseConfigured()) return null;
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL!;
   const key = (process.env.SUPABASE_SERVICE_ROLE_KEY ||

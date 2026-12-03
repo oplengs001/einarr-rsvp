@@ -252,6 +252,9 @@ export default function CaptainDashboardClient({
               <Link href="/" className={navBtn}>
                 View invite
               </Link>
+              <Link href="/tournament" className={navBtn}>
+                Tournament
+              </Link>
               <button
                 type="button"
                 onClick={handleExportCsv}
